@@ -1,0 +1,29 @@
+public/CNAME
+  64ce3448e27fe151 1
+src/config.ts
+  64ce3448e27fe151 2-6,17,22
+.github/workflows/deploy.yml
+  64ce3448e27fe151 1-43
+src/constants.ts
+  64ce3448e27fe151 22,28,34,40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.3.4",
+  "base_commit_sha": "ca985c8b6a0357b52fecb0f3e4fba650a897d8b5",
+  "prompts": {
+    "64ce3448e27fe151": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cf70c3f7-e5d3-47b8-bf06-7e4a8ecd8207",
+        "model": "claude-opus-4-7"
+      },
+      "human_author": "Enes Poyraz",
+      "messages": [],
+      "total_additions": 55,
+      "total_deletions": 11,
+      "accepted_lines": 55,
+      "overriden_lines": 0
+    }
+  }
+}
